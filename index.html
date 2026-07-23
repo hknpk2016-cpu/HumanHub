@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HumanHub | Community Volunteer Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <button id="darkModeBtn" class="theme-toggle">🌙 Dark Mode</button>
+
+    <div class="card-container">
+
+        <h1 class="card-title">HumanHub</h1>
+        <p class="card-subtitle">
+            Community Volunteer Registration System
+        </p>
+
+        <div class="header-status">
+
+            <div class="volunteer-badge">
+                Volunteer ID :
+                <span id="volunteerID"></span>
+            </div>
+
+            <div id="clock" class="live-clock"></div>
+
+        </div>
+
+        <div class="progress">
+
+            <div class="progress__bar" id="progressBar"></div>
+
+        </div>
+
+        <form id="volunteerForm">
+
+            <div class="form-group">
+
+                <label class="form-group__label">Full Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    class="form-group__input"
+                    placeholder="Enter Full Name">
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">Email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    class="form-group__input"
+                    placeholder="example@gmail.com">
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">Phone Number</label>
+
+                <input
+                    type="text"
+                    id="phone"
+                    class="form-group__input"
+                    placeholder="03001234567">
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">CNIC</label>
+
+                <input
+                    type="text"
+                    id="cnic"
+                    class="form-group__input"
+                    placeholder="12345-1234567-1">
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">Age</label>
+
+                <input
+                    type="number"
+                    id="age"
+                    class="form-group__input">
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">Gender</label>
+
+                <select id="gender" class="form-group__select">
+
+                    <option value="">Select</option>
+
+                    <option>Male</option>
+
+                    <option>Female</option>
+
+                    <option>Other</option>
+
+                </select>
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">City</label>
+
+                <select id="city" class="form-group__select">
+
+                    <option value="">Choose City</option>
+
+                    <option>Islamabad</option>
+
+                    <option>Rawalpindi</option>
+
+                    <option>Lahore</option>
+
+                    <option>Karachi</option>
+
+                    <option>Peshawar</option>
+
+                    <option>Quetta</option>
+
+                </select>
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">Volunteer Category</label>
+
+                <select id="category" class="form-group__select">
+
+                    <option value="">Choose</option>
+
+                    <option>Blood Donation</option>
+
+                    <option>Tree Plantation</option>
+
+                    <option>Animal Rescue</option>
+
+                    <option>Food Distribution</option>
+
+                    <option>Teaching Children</option>
+
+                    <option>Disaster Relief</option>
+
+                </select>
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">Availability</label>
+
+                <select id="availability" class="form-group__select">
+
+                    <option value="">Select</option>
+
+                    <option>Weekdays</option>
+
+                    <option>Weekends</option>
+
+                    <option>Both</option>
+
+                </select>
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="checkbox-group">
+
+                <label class="checkbox-group__title">Skills</label>
+
+                <div class="checkbox-group__grid">
+
+                    <label><input type="checkbox" value="Teaching"> Teaching</label>
+
+                    <label><input type="checkbox" value="Driving"> Driving</label>
+
+                    <label><input type="checkbox" value="Cooking"> Cooking</label>
+
+                    <label><input type="checkbox" value="Photography"> Photography</label>
+
+                    <label><input type="checkbox" value="First Aid"> First Aid</label>
+
+                </div>
+
+                <small id="skillError" class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-group__label">Previous Experience</label>
+
+                <textarea
+                    id="experience"
+                    class="form-group__textarea"
+                    rows="6"
+                    maxlength="300"
+                    placeholder="Write your experience..."></textarea>
+
+                <div class="char-counter">
+                    <span id="charCount">0</span>/300
+                </div>
+
+                <small class="form-group__error"></small>
+
+            </div>
+
+            <div class="terms-option">
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="terms">
+
+                    I agree to the Terms & Conditions.
+
+                </label>
+
+                <small id="termsError" class="form-group__error"></small>
+
+            </div>
+
+            <div class="form-actions">
+
+                <button
+                    type="submit"
+                    class="btn btn--primary">
+
+                    Register
+
+                </button>
+
+                <button
+                    type="reset"
+                    class="btn btn--secondary">
+
+                    Reset
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <div id="popup" class="modal">
+
+        <div class="modal__dialog">
+
+            <h2 class="modal__title">🎉 Registration Successful!</h2>
+
+            <p class="modal__body">
+
+                Thank you for becoming a HumanHub Volunteer.
+
+            </p>
+
+            <button id="closePopup" class="btn btn--primary">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
